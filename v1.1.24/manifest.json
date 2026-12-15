@@ -1,0 +1,16 @@
+{
+  "version": "v1.1.24",
+  "date": "2026-12-15T20:33:12.201222+00:00",
+  "minVersion": "v1.1.24",
+  "images": {
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:f1d4703809d163beb68ac926ba6d60ade908b3149a73f73ced67c6cd285b16e7",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:508073e2f6592c85897191ff2644357bc91851a0254f02f428d3d6247daac7c5",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:40eeaf1a200f207331d06cc00e536e1a0cb98b2e1fea41dfdec605c738cfdb09",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:78d74cc68b906bc5525041c6e611c403dded5491fa6f286300b90f7a2c20d5fd"
+  },
+  "deploy": {
+    "path": "v1.1.24/deploy.tar.gz",
+    "sha256": "7792764f5e6dc135b074228e002a0be9f628a5e62d52fb52b507b483f2d8e5f7"
+  },
+  "notes": "What's new in this update\n\nInventory\n- Increasing or decreasing an item's quantity now saves automatically after a short pause and updates its stock badge (Out of Stock, Low Stock, In Stock) and inventory total live without needing to click away or reload.\n\nThe shop computer\n- Adds the backup release signing public key so your shop computer can verify future key updates automatically.\n- Connects default public updates to GitHub (enigma-tech-solutions/tessera-releases).\n\nThe update makes a safety copy of your records first. The app is away for a short while near the end."
+}
