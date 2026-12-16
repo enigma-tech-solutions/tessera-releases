@@ -1,0 +1,16 @@
+{
+  "version": "v1.1.25",
+  "date": "2026-12-16T16:13:18.420167+00:00",
+  "minVersion": "v1.1.24",
+  "images": {
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:4062b9921ac32ad67644093417f2bcb6d88a471121bac10285a829c19f51e712",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:990c235de5763d9fda1638be7bed31317b9f71f50c4a202cce86bf1cf4bb56b4",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:f7f04371dfcf20aec806018f0ff0d8951144240df74c8b5a7ec1697868c2dd34",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:0575374fa6869514aaa802c8718fcfb286be4f50f3054330662be244e028e3f6"
+  },
+  "deploy": {
+    "path": "v1.1.25/deploy.tar.gz",
+    "sha256": "f49c16924d40e60e649fd93f1758ed540f55baa01f188129c2094ad59287d071"
+  },
+  "notes": "Tessera Box now works alongside Docker Desktop on Windows and Linux without asking you to uninstall Docker Desktop or changing your containers. It also prepares existing boxes to move internal connections off local TCP ports in the next update, automatically picks the next free local port if 83 is already in use, and adds an optional setting to let the PC sleep when idle."
+}
