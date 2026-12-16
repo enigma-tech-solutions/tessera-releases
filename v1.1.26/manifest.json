@@ -1,0 +1,16 @@
+{
+  "version": "v1.1.26",
+  "date": "2026-12-16T16:20:04.219376+00:00",
+  "minVersion": "v1.1.25",
+  "images": {
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:8113fc6e6c994e938becf2ce258c272a3a579c1b879166d079c9af8b39ecf144",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:e496d5d7358f4c59fa942f6a17c3131a793b78e8e883277d4c0f2711799d57d2",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:3897f23eb8c9ff890d0065292eaff8c8a292c4a17e6874cb526cacc4668d7812",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:31ad34417410f85bd23a3d836e6b649d1c291cdd98cbc471b00776dc51b08f17"
+  },
+  "deploy": {
+    "path": "v1.1.26/deploy.tar.gz",
+    "sha256": "8349c811e4db6e659bd8904612c9c7e929a93db29e252270b7073903d0fddee8"
+  },
+  "notes": "Moves internal box connections onto private root-only Unix sockets and a dedicated br-tessera network so local ports 3000, 3001, 3002, and 8200 stay completely free for Docker Desktop and other tools. New Windows installs no longer turn off WSL localhost forwarding, and upgraded boxes automatically restore it once the switch finishes."
+}
