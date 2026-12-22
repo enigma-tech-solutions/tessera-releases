@@ -1,16 +1,16 @@
 {
-  "version": "v1.1.26",
-  "date": "2026-12-16T16:20:04.219376+00:00",
+  "version": "v1.1.27",
+  "date": "2026-12-22T21:21:20.076299+00:00",
   "minVersion": "v1.1.25",
   "images": {
-    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:8113fc6e6c994e938becf2ce258c272a3a579c1b879166d079c9af8b39ecf144",
-    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:e496d5d7358f4c59fa942f6a17c3131a793b78e8e883277d4c0f2711799d57d2",
-    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:3897f23eb8c9ff890d0065292eaff8c8a292c4a17e6874cb526cacc4668d7812",
-    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:31ad34417410f85bd23a3d836e6b649d1c291cdd98cbc471b00776dc51b08f17"
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:5261958f964ec9c3b59b3de50b21f4ed6f4766cea7901a6e627f1838faceb332",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:7b432df2717addc47bdd75cb4d25998cdda9c55b430abd535c8c9d4513a210c8",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:6e768159cb6ba6392ac1c060dd55b8c0bdc196ae319e0821d13a4409ec045a6a",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:347ff1a835fb9e55987b2d88e76a3a73c27b2976601725a32a79174e89c9e1e6"
   },
   "deploy": {
-    "path": "v1.1.26/deploy.tar.gz",
-    "sha256": "8349c811e4db6e659bd8904612c9c7e929a93db29e252270b7073903d0fddee8"
+    "path": "v1.1.27/deploy.tar.gz",
+    "sha256": "66f98359113462ca46aac9b62802744767226b8d07c5aabce3a2661c8d1cf3d5"
   },
-  "notes": "Moves internal box connections onto private root-only Unix sockets and a dedicated br-tessera network so local ports 3000, 3001, 3002, and 8200 stay completely free for Docker Desktop and other tools. New Windows installs no longer turn off WSL localhost forwarding, and upgraded boxes automatically restore it once the switch finishes."
+  "notes": "What's new in this update\n\nTessera Server\n- Renamed the shop computer software from Tessera Box to Tessera Server across setup, desktop windows, and menus.\n- Made the welcome screen and setup steps plain and straightforward, without asking for extra accounts up front.\n- Fixed a Windows 11 check that could wrongly flag virtualization as turned off when Windows security features are enabled, and added a button to restart straight into PC settings with clear steps by computer brand.\n\nRecovery Sheet\n- Added a Print Recovery Sheet button directly on the Recovery Sheet screen during setup so you can print a clean one-page sheet instead of copying by hand.\n- Added Print a new Recovery Sheet to the Tessera Server window menu in case you didn't have a printer during setup or ever lose your sheet (with the option to keep your old sheet working or cancel a lost master key).\n\nMore ways to connect\n- Choose how you want to reach your shop during setup or anytime afterward from Change how you connect: just on this computer (no extra accounts), phones and other computers with Tailscale, your own web address with Cloudflare, direct HTTPS on Linux, or your own reverse proxy on Linux.\n\nThe update makes a safety copy of your records first. The app is away for a short while near the end."
 }
