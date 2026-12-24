@@ -1,0 +1,16 @@
+{
+  "version": "v1.1.29",
+  "date": "2026-12-24T18:34:32.410883+00:00",
+  "minVersion": "v1.1.28",
+  "images": {
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:d758fdd9eee8a127fde7f2d7cb308122df3f36ee0b0c0768218b80f2c6f12ce9",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:f926f5c06b4eee3eab031a68523f81acc60a7741551adcd589b814d106109cb6",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:2546a94892dfed8ba2281d636426b80b6d3f263ceedecbc3161c002946c572b4",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:98b53953f3f2a491337d5297f0ca92504d8c53dae068d1135d93bab61542b62d"
+  },
+  "deploy": {
+    "path": "v1.1.29/deploy.tar.gz",
+    "sha256": "e68fd868ac82ee182507a439ea22a022791c9317400509282efa8a5db9c95870"
+  },
+  "notes": "What's new in this update\n\nFully open-source foundation\n- Replaced the server's secrets safe and background memory storage with 100% open-source software (OpenBao and Valkey) so every piece of Tessera is open source from top to bottom.\n- Upgrading from v1.1.28 moves your secrets safe and active sessions over automatically without changing your passwords, keys, or shop records.\n- Nightly backups now save verified snapshots of the secrets safe, and restoring from either a new backup or an older backup drive works automatically.\n\nClearer Recovery Sheet labels\n- Renamed \"Box 1\" to \"Unlock Key\" and \"Box 2\" to \"Master Key\" across the printable Recovery Sheet, setup prompts, Tessera Server, and the in-app Help guide.\n- Cleaned up the remaining section titles on the printed one-page Recovery Sheet (\"Unlocking the drive\" and \"The shop's accounts\") so every prompt matches what is on the page.\n\nSmoother server updates\n- Hosting servers with a website and public demo now reconnect those services cleanly during network upgrades and rollbacks.\n\nThe update makes a safety copy of your records first. The app is away for a short while near the end."
+}
