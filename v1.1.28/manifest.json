@@ -1,0 +1,16 @@
+{
+  "version": "v1.1.28",
+  "date": "2026-12-24T17:44:32.205303+00:00",
+  "minVersion": "v1.1.25",
+  "images": {
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:fa0c147a5d72c5695be301816aef83cdbf2b434e672415491f012aec1f1e0174",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:d79689136892fd3d821202ae46fa8893724e881213be52ce0bd183bddb05a2f7",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:9e442e6a378d8cf5ca588c05b6e7e79fcf9e91dd73e7bada347a8b7b3a23fd9e",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:ca278ec44d7bbdf221253abb2863641cf221cf1966ccfaf1585acb77b272de8f"
+  },
+  "deploy": {
+    "path": "v1.1.28/deploy.tar.gz",
+    "sha256": "89e29fa73749ae75c6f3d4cce3ffad6adf65ae5ab18a2f3eb008ca3490ccb466"
+  },
+  "notes": "What's new in this update\n\nOffline card sales and the register\n- Card sales taken on Square while the internet is out hold onto their receipt cleanly and match up automatically once the connection returns.\n- A sale still waiting on the bank is protected from double payment, accidental editing, or cancellation, with an owner option to clear a charge that never came through.\n- Held offline sales catch up in smaller steady batches, and any sale that needs attention shows a clear message on the held-sales list.\n- Quick Price rounds half-cents up cleanly, and refunded or cancelled bills stay locked so totals cannot drift later.\n\nFaster on older shop computers and phones\n- Customer quote and payment links open right away without waiting for staff background checks.\n- Photos in the customer portal load smaller previews first and open full size when tapped, making mobile pages much faster.\n- Background work, nightly off-site backups, and large part price checks use much less memory and processor power on older back-office computers.\n- The Tessera Server window checks status quietly in the background instead of waking up every few seconds while idle.\n\nParts, jobs, and reports\n- Suggested parts on a job now stick to parts that genuinely belong together, and brand-new shops get helpful job-type suggestions right away.\n- The refund reasons chart keeps the top eight reasons neat and readable, and light mode cards stay crisp without dark colors bleeding through.\n\nSecurity and preparing for the next upgrade\n- Tighter limits on owner PIN guesses, two-step sign-in codes, shared-device sign-outs, and customer portal links.\n- Unplugging a backup drive during its password prompt now recovers cleanly instead of getting stuck.\n- Prepares your server's updater and backup tools for the upcoming upgrade to fully open-source storage and secrets software.\n\nThe update makes a safety copy of your records first. The app is away for a short while near the end."
+}

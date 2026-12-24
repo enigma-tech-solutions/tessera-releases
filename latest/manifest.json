@@ -1,16 +1,16 @@
 {
-  "version": "v1.1.27",
-  "date": "2026-12-22T21:21:20.076299+00:00",
+  "version": "v1.1.28",
+  "date": "2026-12-24T17:44:32.205303+00:00",
   "minVersion": "v1.1.25",
   "images": {
-    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:5261958f964ec9c3b59b3de50b21f4ed6f4766cea7901a6e627f1838faceb332",
-    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:7b432df2717addc47bdd75cb4d25998cdda9c55b430abd535c8c9d4513a210c8",
-    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:6e768159cb6ba6392ac1c060dd55b8c0bdc196ae319e0821d13a4409ec045a6a",
-    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:347ff1a835fb9e55987b2d88e76a3a73c27b2976601725a32a79174e89c9e1e6"
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:fa0c147a5d72c5695be301816aef83cdbf2b434e672415491f012aec1f1e0174",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:d79689136892fd3d821202ae46fa8893724e881213be52ce0bd183bddb05a2f7",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:9e442e6a378d8cf5ca588c05b6e7e79fcf9e91dd73e7bada347a8b7b3a23fd9e",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:ca278ec44d7bbdf221253abb2863641cf221cf1966ccfaf1585acb77b272de8f"
   },
   "deploy": {
-    "path": "v1.1.27/deploy.tar.gz",
-    "sha256": "66f98359113462ca46aac9b62802744767226b8d07c5aabce3a2661c8d1cf3d5"
+    "path": "v1.1.28/deploy.tar.gz",
+    "sha256": "89e29fa73749ae75c6f3d4cce3ffad6adf65ae5ab18a2f3eb008ca3490ccb466"
   },
-  "notes": "What's new in this update\n\nTessera Server\n- Renamed the shop computer software from Tessera Box to Tessera Server across setup, desktop windows, and menus.\n- Made the welcome screen and setup steps plain and straightforward, without asking for extra accounts up front.\n- Fixed a Windows 11 check that could wrongly flag virtualization as turned off when Windows security features are enabled, and added a button to restart straight into PC settings with clear steps by computer brand.\n\nRecovery Sheet\n- Added a Print Recovery Sheet button directly on the Recovery Sheet screen during setup so you can print a clean one-page sheet instead of copying by hand.\n- Added Print a new Recovery Sheet to the Tessera Server window menu in case you didn't have a printer during setup or ever lose your sheet (with the option to keep your old sheet working or cancel a lost master key).\n\nMore ways to connect\n- Choose how you want to reach your shop during setup or anytime afterward from Change how you connect: just on this computer (no extra accounts), phones and other computers with Tailscale, your own web address with Cloudflare, direct HTTPS on Linux, or your own reverse proxy on Linux.\n\nThe update makes a safety copy of your records first. The app is away for a short while near the end."
+  "notes": "What's new in this update\n\nOffline card sales and the register\n- Card sales taken on Square while the internet is out hold onto their receipt cleanly and match up automatically once the connection returns.\n- A sale still waiting on the bank is protected from double payment, accidental editing, or cancellation, with an owner option to clear a charge that never came through.\n- Held offline sales catch up in smaller steady batches, and any sale that needs attention shows a clear message on the held-sales list.\n- Quick Price rounds half-cents up cleanly, and refunded or cancelled bills stay locked so totals cannot drift later.\n\nFaster on older shop computers and phones\n- Customer quote and payment links open right away without waiting for staff background checks.\n- Photos in the customer portal load smaller previews first and open full size when tapped, making mobile pages much faster.\n- Background work, nightly off-site backups, and large part price checks use much less memory and processor power on older back-office computers.\n- The Tessera Server window checks status quietly in the background instead of waking up every few seconds while idle.\n\nParts, jobs, and reports\n- Suggested parts on a job now stick to parts that genuinely belong together, and brand-new shops get helpful job-type suggestions right away.\n- The refund reasons chart keeps the top eight reasons neat and readable, and light mode cards stay crisp without dark colors bleeding through.\n\nSecurity and preparing for the next upgrade\n- Tighter limits on owner PIN guesses, two-step sign-in codes, shared-device sign-outs, and customer portal links.\n- Unplugging a backup drive during its password prompt now recovers cleanly instead of getting stuck.\n- Prepares your server's updater and backup tools for the upcoming upgrade to fully open-source storage and secrets software.\n\nThe update makes a safety copy of your records first. The app is away for a short while near the end."
 }
