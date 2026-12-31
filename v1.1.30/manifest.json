@@ -1,0 +1,16 @@
+{
+  "version": "v1.1.30",
+  "date": "2026-12-31T17:54:57.102429+00:00",
+  "minVersion": "v1.1.28",
+  "images": {
+    "backend": "ghcr.io/enigma-tech-solutions/enigma-backend@sha256:d7ed9c58d841eefc2db998a409c5ec433d203523cdb5a26b7678ac2344f51487",
+    "frontend": "ghcr.io/enigma-tech-solutions/enigma-frontend@sha256:ee3e931bb71eda1354ee357cb4e1cb8df8a6ca6c66db27f27c26c89bdddd476b",
+    "pgbouncer": "ghcr.io/enigma-tech-solutions/enigma-pgbouncer@sha256:b02a34179b7fff96a386c61d5d10c09ad8328afd1e26d858348f0b07c836d284",
+    "backup": "ghcr.io/enigma-tech-solutions/enigma-backup@sha256:35960bb9c18765d77371e2dae0bebe5897f654c4e81ef1a14f56d9dd2349ff6b"
+  },
+  "deploy": {
+    "path": "v1.1.30/deploy.tar.gz",
+    "sha256": "a73b9db1af043b18936cd289f031d893f3a7a7bb3483cdf0cde0f8a7322a42df"
+  },
+  "notes": "What's new in this update\n\nLocked shop records on any PC (no BitLocker or disk reinstall needed)\n- Tessera Server now keeps your shop's records in a locked file of their own on both Windows and Linux, unlocked automatically by your PC's built-in security chip.\n- Windows PCs no longer need BitLocker, Device encryption, or a Microsoft account to run Tessera Server.\n- Ubuntu and Linux Mint PCs with an unlocked drive can now set up Tessera Server directly without reinstalling Linux.\n- PCs without a security chip can protect records with unlock words typed at startup, and any PC can turn on \"Also ask for unlock words each time it starts\" from Tessera Server's menu.\n- Setup prints your Drive Recovery Words right on your Recovery Sheet alongside your Unlock Key and Master Key, and choosing \"Print a new Recovery Sheet\" creates a fresh set of Drive Recovery Words so a newly printed sheet always stands on its own.\n- On Windows, Tessera Server keeps at least 20 GB free on drive C: for Windows updates, turns off hibernation while installed, and stops the shop's software from starting on the plain disk if the records file is still locked.\n\nTessera Server installer polish\n- Centered the setup card cleanly on screen and replaced arrow markers with clean bullet dots.\n- Updated the Windows welcome screen with a realistic 5 to 10 minute setup time and clearer wording explaining why Windows Subsystem for Linux (WSL) needs one restart.\n- Removed redundant approval wording on passing PC checks and cut unnecessary informational notices so only actionable checks stand out.\n\nThe update makes a safety copy of your records first. The app is away for a short while near the end."
+}
